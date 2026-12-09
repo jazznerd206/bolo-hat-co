@@ -1,6 +1,6 @@
 import SiteHeader from '../../components/SiteHeader/SiteHeader.jsx'
 import SiteFooter from '../../components/SiteFooter/SiteFooter.jsx'
-import logo from '../../assets/bolo/logo.png'
+import BrandLogo from '../../components/BrandLogo/BrandLogo.jsx'
 import midnight from '../../assets/bolo/midnight.webp'
 import olive from '../../assets/bolo/olive.webp'
 import styles from './LandingPage.module.css'
@@ -17,7 +17,7 @@ export default function LandingPage() {
       <main id="main" tabIndex={-1}>
         <section className={styles.hero} aria-labelledby="hero-title">
           <div className={styles.heroCopy}>
-            <img className={styles.logo} src={logo} width="174" height="178" alt="BOLO Hat Co. — Est. 2026 — Handmade in Seattle, WA" />
+            <BrandLogo />
             <p className={styles.eyebrow}>Made by hand. Worn your way.</p>
             <h1 id="hero-title">Character comes<br />with the brim.</h1>
             <p className={styles.intro}>Handmade hats from Seattle, Washington. An appreciation for the details that make a hat your own.</p>
