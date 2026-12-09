@@ -1,16 +1,20 @@
-# React + Vite
+# BOLO Hat Co. — client
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React + Vite. From this directory, run:
 
-Currently, two official plugins are available:
+```sh
+npm ci
+npm run dev
+npm run lint
+npm run build
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Frontend conventions
 
-## React Compiler
+- App.jsx composes the current page; pages own page-specific layouts.
+- Components contain their JSX and sibling `.module.css` files. Import modules as `styles` for local class names.
+- Keep index.css limited to tokens, typography, resets, and accessibility defaults.
+- Store static images under src/assets; import them so Vite resolves paths and fingerprints files.
+- Keep dependencies minimal. Add routing, shared state, and API modules when real requirements justify them.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The landing page is an initial visual direction, not a storefront. Hat names and copy are editorial placeholders. No inventory, prices, checkout, or contact details are assumed. The current logo is a raster extraction from the supplied liner photo; replace with original artwork when available. Hat photographs are compressed review placeholders; replace with full-resolution optimized assets before launch.
