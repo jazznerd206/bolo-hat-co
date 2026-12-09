@@ -10,8 +10,8 @@
   --color-muted: #854a42;
   --color-on-olive: var(--color-background);
   --color-line: #8d2c2b40;
-  --font-body: system-ui, sans-serif;
-  --font-display: Georgia, 'Times New Roman', serif;
+  --font-body: 'Arvo', Georgia, 'Times New Roman', serif;
+  --font-display: var(--font-body);
   --content-width: 76rem;
   --gutter: clamp(1.25rem, 5vw, 4rem);
   font-family: var(--font-body);
